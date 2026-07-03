@@ -1,0 +1,37 @@
+# --- Agent/assistant working files (never publish) ---
+docs/superpowers/
+docs/plans/
+docs/specs/
+.claude/
+CLAUDE.local.md
+*.agent-notes.md
+
+# --- Env & secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Node ---
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# --- Next.js / Turborepo / Vercel ---
+.next/
+.turbo/
+.vercel/
+
+# --- Python (services/statement-parser) ---
+__pycache__/
+*.pyc
+.venv/
+
+# --- AWS CDK ---
+cdk.out/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
